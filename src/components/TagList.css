@@ -1,0 +1,28 @@
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  background: white;
+  color: #555;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.tag-clickable {
+  cursor: pointer;
+}
+
+.tag-clickable:hover {
+  background: #f5f5f5;
+  border-color: #999;
+  color: #333;
+}
